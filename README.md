@@ -17,7 +17,6 @@ If you find this GitHub repo useful in your research work, please consider citin
 	year = {2026},
 	pages = {233},
 }
-
 ``` 
 
 ## Requirements
@@ -76,7 +75,9 @@ Three of these datasets focus on credit approval prediction (where the predictio
 
 
 Additionally, we considered two datasets from other domains: 
+
 4. **Adult** income dataset (with the prediction target as income levels)
+
 5. **Law** education dataset(where the outcome is bar passage for law school students).
 
 These datasets range in sample size from 462 to 16,668 instances and include varying numbers of features (both categorical and numerical), which demonstrate the generalizability of our experiments.
